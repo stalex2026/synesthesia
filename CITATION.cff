@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you refer to this essay, please cite it using the metadata below — preferably via its DOI."
+title: "Synesthesia: Mechanisms, Mappings, and the Geometry of the Senses"
+abstract: "A multidisciplinary analysis arguing that synesthesia reflects the brain’s assignment of signal to a built internal representational geometry — which sense fills the map being secondary to the map itself — with evidence drawn from neuroscience, genetics, information theory, linguistics, and the philosophy of mind."
+authors:
+  - family-names: "Stan"
+    given-names: "Alexandru C."
+    orcid: "https://orcid.org/0000-0002-7463-0393"
+version: "1.0.0"
+date-released: "2026-08-09"
+license: CC-BY-4.0
+url: "https://github.com/stalex2026/synesthesia"
+repository-code: "https://github.com/stalex2026/synesthesia"
+keywords:
+  - "synesthesia"
+  - "ideasthesia"
+  - "grapheme-color synesthesia"
+  - "cross-modal perception"
+  - "consciousness"
+  - "philosophy of mind"
+  - "neural connectivity"
+  - "information theory"
+preferred-citation:
+  type: article
+  title: "Synesthesia: Mechanisms, Mappings, and the Geometry of the Senses"
+  authors:
+    - family-names: "Stan"
+      given-names: "Alexandru C."
+      orcid: "https://orcid.org/0000-0002-7463-0393"
+  year: 2026
+  doi: "10.5281/zenodo.XXXXXXX"
+  url: "https://doi.org/10.5281/zenodo.XXXXXXX"
